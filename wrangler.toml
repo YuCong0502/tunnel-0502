@@ -1,12 +1,10 @@
-name = "tunnel-0502"
-main = "_worker.js"
+name = "yucong"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
-keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "5fdbdbd5926f45d7b2cb35a528dac7bd"
-
 
 
 
